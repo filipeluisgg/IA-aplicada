@@ -35,8 +35,8 @@ export default async function Page() {
     >
       <Confetti />
       <h1 style={{ maxWidth: '40ch', fontSize: '1.75rem', lineHeight: 1.3 }}>
-        Nesse exato momento, estou construindo um lugar na internet, onde quem
-        trabalha com tecnologia possa consumir conteúdos com valor concreto.
+        Nesse exato momento, estou construindo um lugar na internet, onde quem trabalha com
+        tecnologia possa consumir conteúdos com valor concreto.
       </h1>
       <p>
         {total === null

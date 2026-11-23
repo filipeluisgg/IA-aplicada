@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+build
+.agents
+.claude
+package-lock.json
+skills-lock.json
