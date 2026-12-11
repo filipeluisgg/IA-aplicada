@@ -12,8 +12,7 @@ async function getDatabaseStatus() {
            AS opened_connections`,
     )
     const { version, max_connections, opened_connections } = rows[0]
-    // Erro proposital: devolve uma versão fixa e errada para o teste E2E reprovar.
-    return { version: '16.0', max_connections, opened_connections }
+    return { version, max_connections, opened_connections }
   } finally {
     await client.end()
   }
