@@ -33,6 +33,13 @@ async function waitForServer(url, timeoutMs = 30_000) {
 }
 
 export async function setup({ provide }) {
+  // O `next start` roda em produção e não carrega .env.development sozinho.
+  process.loadEnvFile(new URL('../.env.development', import.meta.url))
+  execFileSync('docker', ['compose', '--env-file', '.env.development', 'up', '-d', '--wait'], {
+    cwd: root,
+    stdio: 'inherit',
+  })
+
   execFileSync(process.execPath, [nextBin, 'build'], { cwd: root, stdio: 'inherit' })
 
   const port = await getFreePort()
